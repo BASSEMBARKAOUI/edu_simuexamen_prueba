@@ -1,0 +1,9 @@
+{
+    "recommendations": [
+        "gruntfuggly.todo-tree",
+        "mhutchie.git-graph",
+        "davidanson.vscode-markdownlint",
+        "shd101wyy.markdown-preview-enhanced",
+        "yzhang.markdown-all-in-one"
+    ]
+}
