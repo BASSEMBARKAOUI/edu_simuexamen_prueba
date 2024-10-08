@@ -2,11 +2,11 @@
 
 Deberás realizar los siguientes ejercios, no sin antes revisar las especificaciones generales y específicas a cada uno:
 
-- [Algunas cosideraciones genéricas](#algunas-cosideraciones-genéricas)
-- [Entorno](#entorno)
-- [Ejercicios](#ejercicios)
-  - [Ejercicio 1](#ejercicio-1)
-  - [Ejercicio 2](#ejercicio-2)
+- [Especificaciones](#especificaciones)
+  - [Algunas cosideraciones genéricas](#algunas-cosideraciones-genéricas)
+  - [Ejercicios](#ejercicios)
+    - [Ejercicio 1](#ejercicio-1)
+    - [Ejercicio 2](#ejercicio-2)
 
 ## Algunas cosideraciones genéricas
 
@@ -38,10 +38,16 @@ Deberás realizar los siguientes ejercios, no sin antes revisar las especificaci
 
 ⚠️ ⚠️ Muy importante, debes seguir la lista de comprobación especificada en el fichero [`checklist.md`](checklist.md). Sobre todo no te olvides de dejar perfectamente claro **los ejercicios que has resueltos para solicitar su revisión. Los ejercicios que no estén marcados NO SE REVISARÁN!** ⚠️ ⚠️
 
-## Entorno
-
 ## Ejercicios
 
 ### Ejercicio 1
 
+En el siguiente cuadro de testo, codifica comandos en git para entregar tu actividad
+
+```txt
+# TODO: Escribe aquí tu respuesta
+```
+
 ### Ejercicio 2
+
+Genera un script en [`src/empezar.sh`](`src/empezar.sh`) que te agilice todos los comandos descritos en el [README.md](README.md)

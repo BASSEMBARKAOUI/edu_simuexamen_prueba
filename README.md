@@ -29,7 +29,7 @@ Dispones en este equipo de:
     ssh-keygen -t rsa -q -f "$HOME/.ssh/id_rsa" -N ""
 
     # Imprimirás por consola tu clava pública para copy/pastearla en gitlab
-    cat .ssh/id_rsa.pub
+    cat ~.ssh/id_rsa.pub
     ```
 
     ![Captura setting ssh keys en Gitlab](./doc/img/captura-gitlab-sshkeys.png)
