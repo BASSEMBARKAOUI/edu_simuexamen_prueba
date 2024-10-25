@@ -2,11 +2,10 @@
 
 Deberás realizar los siguientes ejercios, no sin antes revisar las especificaciones generales y específicas a cada uno:
 
-- [Especificaciones](#especificaciones)
-  - [Algunas cosideraciones genéricas](#algunas-cosideraciones-genéricas)
-  - [Ejercicios](#ejercicios)
-    - [Ejercicio 1](#ejercicio-1)
-    - [Ejercicio 2](#ejercicio-2)
+- [Algunas cosideraciones genéricas](#algunas-cosideraciones-genéricas)
+- [Ejercicios](#ejercicios)
+  - [Ejercicio 1](#ejercicio-1)
+  - [Ejercicio 2](#ejercicio-2)
 
 ## Algunas cosideraciones genéricas
 
@@ -50,4 +49,4 @@ En el siguiente cuadro de testo, codifica comandos en git para entregar tu activ
 
 ### Ejercicio 2
 
-Genera un script en [`src/empezar.sh`](`src/empezar.sh`) que te agilice todos los comandos descritos en el [README.md](README.md)
+Genera un script en [`src/empezar.sh`](src/empezar.sh) que te agilice todos los comandos descritos en el [README.md](README.md)
