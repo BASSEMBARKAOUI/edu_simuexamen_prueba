@@ -57,7 +57,7 @@ Dispones en este equipo de:
 1. Crea y sitúate en tu *release branch*. Recuerda, esta es la forma de hacerlo. Pon el nombre de tu rama de entrega tal y como lo has hecho en tus actividades prácticas.
 
     ```bash
-    git checkout -b rb/examen/nombreApellido/develop
+    git checkout -b rb/nombreApellido/develop
     ```
 
 1. Sincroniza antes de continuar con tu repo en gitlab con los siguientes comandos (no te olvides de la flag `-u` en el push para que las rama local y remota queden *trackeadas*):
